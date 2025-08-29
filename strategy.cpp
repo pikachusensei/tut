@@ -87,5 +87,6 @@ int main(){
     r2->walk();
     r2->fly();
     r2->projection();
+    cout<<"done"<<endl;
 
 }
